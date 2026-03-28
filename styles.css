@@ -1,0 +1,37 @@
+:root {
+  color-scheme: light;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  min-height: 100vh;
+  background-color: #f8fafc;
+}
+* {
+  box-sizing: border-box;
+}
+button, input, select, textarea {
+  font: inherit;
+}
+.shadow-soft {
+  box-shadow: 0 24px 50px rgba(15, 23, 42, 0.08);
+}
+input[type='file'] {
+  background-clip: padding-box;
+}
+#spinnerOverlay {
+  transition: opacity 0.2s ease;
+}
+#spinnerOverlay.show {
+  display: flex;
+  opacity: 1;
+}
+#spinnerOverlay.hide {
+  opacity: 0;
+  display: none;
+}
+.chart-tooltip {
+  pointer-events: none;
+}
